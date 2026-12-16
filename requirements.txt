@@ -1,0 +1,6 @@
+# Identified by static inspection. Historical versions were not verified.
+matplotlib
+numpy
+pandas
+scipy
+statsmodels
